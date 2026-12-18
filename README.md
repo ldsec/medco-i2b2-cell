@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 ## Documentation
 MedCo documentation is centralized on the following website: 
 [MedCo I2b2 Cell](https://medco.epfl.ch/documentation/developer/components/medco-i2b2-cell.html).
